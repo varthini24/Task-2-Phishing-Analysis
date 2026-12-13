@@ -1,0 +1,30 @@
+TASK 2 - PHISHING EMAIL ANALYSIS
+
+Sender Email:
+authenticationmail@trust.ameribank7.com
+
+Subject:
+A new login to your bank account
+
+Findings:
+
+1. The sender domain is not verified as
+   an official Bank of America domain.
+
+2. The email contains a spelling mistake:
+   "divice" instead of "device".
+
+3. The email creates urgency by asking
+   the user to reset the password immediately.
+
+4. The URL uses an unverified domain.
+
+5. The email uses inconsistent bank names.
+
+6. The IP address 192.168.0.1 is a private
+   IP address and cannot verify the claimed
+   login location.
+
+Conclusion:
+The email contains multiple phishing indicators
+and should be treated as suspicious.

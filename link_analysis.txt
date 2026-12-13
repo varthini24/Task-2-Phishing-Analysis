@@ -1,0 +1,28 @@
+TASK 2 - SUSPICIOUS LINK ANALYSIS
+
+URL Found:
+https://trust.ameribank7.com/reset-password
+
+Observations:
+
+1. The domain is not verified as an
+   official Bank of America domain.
+
+2. The URL contains a password reset path.
+
+3. The email creates urgency to encourage
+   users to click the link.
+
+4. The link should not be trusted without
+   independent verification.
+
+Attachment Analysis:
+
+No attachments were mentioned in the
+provided email sample.
+
+Conclusion:
+
+The URL is suspicious and may be used
+to redirect users to a fraudulent page.
+The link was not opened.

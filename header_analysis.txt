@@ -1,0 +1,21 @@
+TASK 2 - EMAIL HEADER ANALYSIS
+
+Tool:
+MXToolbox Email Header Analyzer
+
+Sample:
+Bank of America phishing email
+
+Observation:
+The provided sample contains basic email
+fields but does not contain complete
+original email headers.
+
+SPF: Not verified
+DKIM: Not verified
+DMARC: Not verified
+
+Conclusion:
+Complete email header analysis could not
+be performed because original headers
+were unavailable.

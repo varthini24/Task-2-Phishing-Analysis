@@ -1,0 +1,30 @@
+TASK 2 - EMAIL BODY ANALYSIS
+
+1. Urgent Language:
+The email says that the account will be
+suspended today.
+
+2. Threatening Language:
+It creates fear by warning the recipient
+about account suspension.
+
+3. Spelling Mistakes:
+The word "divice" is incorrectly spelled.
+The correct spelling is "device".
+
+4. Social Engineering:
+The email uses fear, urgency and trust
+to influence the recipient.
+
+5. Brand Inconsistency:
+The email mentions Bank of America but
+ends with Bank America.
+
+6. Suspicious Request:
+The recipient is asked to reset their
+password using an unverified URL.
+
+Conclusion:
+The email contains multiple suspicious
+characteristics commonly associated
+with phishing attacks.
